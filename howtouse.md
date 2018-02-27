@@ -17,11 +17,11 @@ demoIbasam(nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning =
 * CC_Temp: increase of average water temperature (in degrees Celsius) over the simulation (ex: CC_Temp = 3). 
 * CC_Amp: increase of amplitude of water flow over the simulation (ex: CC_Amp = 1.25, i.e. +25%). 
 
-3. Change default parameters
+3. Model parameterization
 
 By default, Ibasam use the [default parameters](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/src/defaultParameters.h).
 Ibasam load the default parameters using the function [defaultParameters()](
 https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/defaultParameters.R). One can change parameters by modifying demoIbasam function:
 
 
-
+4.  Sensitivity
