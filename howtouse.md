@@ -5,10 +5,17 @@ During simulations, three temporal series of environmental features influenced t
 These series can be observed data for the parameterization of the model (see [section](riverclimate)). To do so, 
 use the R functions called in the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) function:
 ``` R
+demoIbasam <-
+function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, 
+    success = TRUE, empty = TRUE) 
+{
+    empty()
+    def <- defaultParameters()
     #mm <- river_climate_model(nYears + 1, CC_Temp, CC_Amp)
     Reset_environment()
     Prepare_environment_vectors(mm$temperatures, mm$logrelflow)
     setup_environment_parameters(def$envParam)
+...
 ```
 
 with *mm* being a data frame containing daily water temperatures (in Celsius) and water flow (log of m^3/s) over the period to be simulated (years*365).
