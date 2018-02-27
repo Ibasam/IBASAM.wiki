@@ -7,7 +7,7 @@ Welcome to the IBASAM wiki!
 
 IBASAM (Individual Based Atlantic SAlmon Model) is a simulation model, developed with an individual-based demo-genetic structure and integrating a significant amount of knowledge on [*Salmo salar*](http://www.fishbase.se/summary/Salmo-salar.html). To enhance realism, IBASAM has been developed in the framework of pattern-oriented modelling with multiple patterns validation at population levels using specific data collected over 15 yrs on the Scorff river, France. The genetic transmission of traits is included to allow evolutionary changes in Atlantic salmon life history.
 
-See full description of the [IBASAM](model.md)
+See full model description about here: [IBASAM](ibasam)
 
 
 - **How does IBASAM work?**
