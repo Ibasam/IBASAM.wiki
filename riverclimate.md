@@ -17,11 +17,17 @@ function (m, a, cs, alp, bet, d, nbd)
     return(tm)
 }
 ```
-where Mean and Amp were the mean and amplitude of the envi- ronmental parameter (temperature or flow) over a year, t was the Julian day, cs was a shifting parameter to adjust the sinusoidal signal and AR(t) was an autoregressive random error of the form:
+where *m* and *a* were the mean and amplitude of the environmental parameter (temperature or flow) over a year, *d* was the Julian day, *cs* was a shifting parameter to adjust the sinusoidal signal and *error(dd)* was an autoregressive random error of the form:
 
 
-where  ̨ was a non-zero parameter and   was a normal random number centered on 0 and of variance ˇ. The Scorff River data series (over 15 yrs) allowed a parameterization of these two functions: (1) for the river water temperature (T(t)); (2) for the logarithm of the flow (flow(t) in m3 /s) divided by the module of the river (5.03 m3 /s). Table 2 gives the parameters of the adjusted values.
-For further studies simulating climate change, a temporal trend either on the Mean or the Amp parameter could be easily set up.
+where *alp* was a non-zero parameter and *esp* was a normal random number centered on 0 and of variance *bet*. 
+
+The Scorff River data series (over 15 yrs) allowed a parameterization of these two functions: 
+(1) for the river water temperature (T(t)); 
+(2) for the logarithm of the flow (flow(t) in m3 /s) divided by the module of the river (5.03 m3 /s). 
+
+Table 2 gives the parameters of the adjusted values.
+For further studies simulating climate change, a temporal trend either on the mean and amplitude parameters ( *m* and *a* respectively) could be easily set up.
 
 
 ![](CC.png)
