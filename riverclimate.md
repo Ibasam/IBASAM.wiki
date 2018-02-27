@@ -19,7 +19,7 @@ where *m* and *a* were the mean and amplitude of the environmental parameter (te
 
 The Scorff River data series (over 15 yrs) allowed a parameterization of these two functions: 
 1. for the river water temperature (T(t)); 
-2. for the logarithm of the flow (flow(t) in m^3/s) divided by the module of the river (5.03 m^3/s). 
+2. for the logarithm of the flow (flow(t) in m^3^/s) divided by the module of the river (5.03 m^3^/s). 
 
 Link to the [code](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/river_climate_model.R)
 
