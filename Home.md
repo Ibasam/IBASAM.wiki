@@ -9,6 +9,9 @@ IBASAM (Individual Based Atlantic SAlmon Model) is a simulation model, developed
 
 See full model description about here: [IBASAM](ibasam)
 
+- **What is IBASAM’ goal?**
+
+IBASAM is a cohesive and novel tool to assess the effect of potential stressors on evolutionary demography of Atlantic salmon. It includes a demo-genetic structure coupled with the explicit representation of individual variability and complex life histories.
 
 - **How does IBASAM work?**
 
@@ -35,9 +38,7 @@ The IBASAM model was developed in C++ and interfaced as a shared library for R (
 
 [Installation procedure](installation)
 
-- **What is IBASAM’ goal?**
-
-IBASAM is a cohesive and novel tool to assess the effect of potential stressors on evolutionary demography of Atlantic salmon. It includes a demo-genetic structure coupled with the explicit representation of individual variability and complex life histories.
+[How to Use](howtouse)
 
 - **How to contribute to IBASAM?**  
 
