@@ -12,3 +12,7 @@
   + [Ocean climate](oceanclimate) 
 * [Installation](installation)
 * [How To Use](howtouse)
+  + [Input](Input)
+  + [Parametrization](Parametrization)
+  + [Output](Output)
+  + [Sensitivity](Sensitivity)
