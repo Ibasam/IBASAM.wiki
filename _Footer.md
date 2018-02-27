@@ -1,1 +1,1 @@
-This work was financed under the ONEMA-INRA 2008–2010 conventions. 
+This work was financed under the AFB-INRA 2008–2010 conventions. 
