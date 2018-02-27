@@ -3,7 +3,7 @@ see [code](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/river_climate_m
 
 The climate in the simulated river was described by daily water temperature and flow. As explained in the input section, the time series of temperature and flow of a real river can be used for parameterization purpose or specific simulations. However, for further simulations and to obtain realistic replicates of time series of these two environmental factors, a random autore- gressive sinusoidal function was used for each of these factors. The mathematical form of these two functions was:
 
-``` R{.line-numbers}
+``` R
 sinus_model_resid_ar <-
 function (m, a, cs, alp, bet, d, nbd) 
 {
