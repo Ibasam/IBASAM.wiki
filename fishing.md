@@ -43,7 +43,7 @@ vectorSalmon Collection::fishing(double *fishParam)
 ```
 
 
-As an alternative, one can select individuals based on size:
+Alternatively, one can select individuals based on size at return:
 ```C#
 vectorSalmon Collection::fishing(double *fishParam)
 {
