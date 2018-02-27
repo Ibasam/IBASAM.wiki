@@ -13,7 +13,7 @@ IBASAM is a cohesive and novel tool to assess the effect of potential stressors 
 
 - **How does IBASAM work?**
 
-See full model description about here: [IBASAM](ibasam)
+Please see [model description](ibasam) for full explanations, graphics of some of the mathematical functions used and code.
 
 IBASAM is made of 8 submodels representing fundamental biological processes :
 1. [Reproduction and redd creation](Reproduction)
@@ -30,7 +30,7 @@ It also includes 2 environmental submodels to simulate climate change:
 10. River climate (Water temperature and flow)  
 11. Ocean climate
 
-Please see [model description](ibasam) and Piou et al. (2012) for further explanations and graphics of some of the mathematical functions used.
+
 
 - **How to use IBASAM?**
 
