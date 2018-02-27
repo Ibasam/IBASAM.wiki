@@ -22,6 +22,7 @@ IBASAM was developed to cover the entire life cycle of S. salar. Thereby process
 6. [Smoltification](Smoltification)
 7. [Maturation](Maturation)
 8. [Migrations](Migrations)
+9. [Fishing](fishing)
 
 Growth and survival can be split into specific phases depending on the yearly events of the life cycle in the two time steps (summer and winter). The computational order of life cycle events and processes, together with their length (in days) when relevant, are presented in the figure below.
 
