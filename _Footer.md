@@ -1,1 +1,1 @@
-Please contact for information
+This work was financed under the ONEMA-INRA 2008–2010 conventions. 
