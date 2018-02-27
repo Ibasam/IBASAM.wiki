@@ -25,12 +25,10 @@ IBASAM is made of 8 submodels representing fundamental biological processes :
 7. [Maturation](Maturation)
 8. [Migrations](Migrations)
 
-It also includes 1 submodel to simulate impact of fishing and 2 environmental submodels to simulate climate change:  
+It also includes 1 submodel to simulate impact of fishing and 2 environmental submodels to simulate climate change :  
 9. [Fishing](fishing)   
 10. [River climate](riverclimate)  
 11. [Ocean climate](oceanclimate)  
-
-
 
 - **How to use IBASAM?**
 
