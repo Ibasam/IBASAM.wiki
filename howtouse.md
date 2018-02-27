@@ -2,8 +2,8 @@ Below are the steps that should help you install the Ibasam package on your mach
 1. Windows              
 2. Linux 
 
-1. Windows installation  
-=============================================
+# Windows installation  
+
 
 **Tested with Win7 64bit and WinXP 32bit**
 
@@ -30,8 +30,7 @@ II. Steps for installation
 
 
 
-2. Linux installation
-=============================================
+# Linux installation
 
  **Tested with Ubuntu 14.04 64bit**
  
