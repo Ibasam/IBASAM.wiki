@@ -14,7 +14,7 @@ The reproduction events were simulated according to relevant S. salar literature
 
 ## Biological processes
 IBASAM was developed to cover the entire life cycle of S. salar. Thereby processes can be split into specific phases of the life cycle depending on the yearly events and the phases at which they happen. We structured the model in 8 submodels (SM) corresponding to life cycle events and processes:
-1. [Reproduction and redd creation](reproduction.md)
+1. [Reproduction and redd creation](Reproduction.md)
 2. [Emergence from the redds and individual birth](Emergence.md)
 3. [Genetic coding and transmission](Genetic.md)
 4. [Growth](Growth.md)
