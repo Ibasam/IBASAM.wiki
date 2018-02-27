@@ -33,7 +33,7 @@ For the sake of conciseness, all submodels are not extensively justified here. P
 
 The IBASAM model was developed in C++ and interfaced as a shared library for R (R Development Core, 2010) to make easy the statistical analyses of model outputs. The C++ source codes and R scripts to create and use the model as R package are available online on Github. More detailed explanations are provided here:
 
-[Installation procedure](howtouse.md)
+[Installation procedure](installation)
 
 - **What is IBASAM’ goal?**
 
