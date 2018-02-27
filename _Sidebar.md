@@ -1,5 +1,7 @@
 - [Home](home)
 - [Model description](ibasam)
++ [Reproduction](Reproduction)
++ [Genetic](Genetic)
 - [Getting started](start)
 - [How it Works](howitworks)
 - [How To Use](howtouse)
