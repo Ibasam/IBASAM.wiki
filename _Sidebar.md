@@ -8,5 +8,7 @@
   + [Maturation](Maturation)
   + [Migrations](Migrations)
   + [Fishing](Fishing)
+  + [River climate](riverclimate)  
+  + [Ocean climate](oceanclimate) 
 * [Installation](installation)
 * [How To Use](howtouse)
