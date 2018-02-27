@@ -2,6 +2,5 @@
 * [Model description](ibasam)
   + [Reproduction](Reproduction)
   + [Genetic](Genetic)
-* [Getting started](start)
-* [How it Works](howitworks)
+* [Installation](installation)
 * [How To Use](howtouse)
