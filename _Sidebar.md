@@ -4,6 +4,9 @@
   + [Genetic](Genetic)
   + [Growth](Growth)
   + [Survival](Survival)
-
+  + [Smoltification](Smoltification)
+  + [Maturation](Maturation)
+  + [Migrations](Migrations)
+  + [Fishing](Fishing)
 * [Installation](installation)
 * [How To Use](howtouse)
