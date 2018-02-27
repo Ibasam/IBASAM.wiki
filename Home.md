@@ -13,15 +13,15 @@ See full model description about here: [IBASAM](ibasam)
 - **How does IBASAM work?**
 
 IBASAM is made of 8 submodels representing fundamental biological processes :
-1. Reproduction and reddcreation
-2. Emergence from the redds and individual birth
-3. Genetic coding and transmission
-4. Growth
-5. Survival
-6. Smoltification
-7. Maturation
-8. Migrations
-9. Fishing
+1. [Reproduction and redd creation](Reproduction)
+2. [Emergence from the redds and individual birth](Emergence)
+3. [Genetic coding and transmission](Genetic)
+4. [Growth](Growth)
+5. [Survival](Survival)
+6. [Smoltification](Smoltification)
+7. [Maturation](Maturation)
+8. [Migrations](Migrations)
+9. [Fishing](fishing)
 
 It also includes 2 environmental submodels to simulate climate change:  
 10. River climate (Water temperature and flow)  
