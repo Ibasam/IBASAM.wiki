@@ -30,4 +30,6 @@ Table 2 gives the parameters of the adjusted values.
 For further studies simulating climate change, a temporal trend either on the mean and amplitude parameters ( *m* and *a* respectively) could be easily set up.
 
 
+For example, using *a=3* for water temperature and *a=1.25* for water flow, we obtain:
+
 ![](CC.png)
