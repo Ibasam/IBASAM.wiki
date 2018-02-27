@@ -18,7 +18,7 @@ The reproduction events were simulated according to relevant S. salar literature
 
 # BIOLOGICAL PROCESSES
 IBASAM is made of 8 submodels representing fundamental biological processes :
-1. Reproduction and redd creation
+1. [Reproduction and redd creation](reproduction.md)
 2. Emergence from the redds and individual birth
 3. Genetic coding and transmission
 4. Growth
