@@ -1,4 +1,5 @@
 - [Home](home)
+- [Model description](ibasam)
 - [Getting started](start)
 - [How it Works](howitworks)
 - [How To Use](howtouse)
