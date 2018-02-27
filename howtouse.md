@@ -3,7 +3,7 @@
 During simulations, three temporal series of environmental features influenced the life of the individuals: the river temperature, the river flow and the marine growth conditions (a variable synthesizing marine environment effects on growth, see [section](oceanclimate)). 
 
 These series can be observed data for the parameterization of the model (see [section](riverclimate)). To do so, 
-use the R functions called in the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) function:
+use the R functions called from the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) file:
 ``` R
 demoIbasam <-
 function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, 
