@@ -38,12 +38,8 @@ Below are the steps that should help you install the Ibasam package on your mach
 
   a) R installed  
   
-  ```
-  sudo sudo apt-get update
-  
-  sudo apt-get install r-base
-  
-  sudo apt-get install r-base-dev  
+  ``` R
+  sudo apt-get install r-base r-base-dev  
  ```
  
     
