@@ -73,8 +73,9 @@ Below are the steps that should help you install the Ibasam package on your mach
  Open a terminal, navigate to the directory where you currently have the file, and then execute:
 > R CMD INSTALL Ibasam_2.3.2.tar.gz
 
-Alternatively, from [Rstudio](https://www.rstudio.com), Tools > Install packages.  
-In "Install from", select *Package Archive file* and browse the package in the directory where you currently have the file.
+Alternatively, from [Rstudio](https://www.rstudio.com):
+1. Tools > Install packages.  
+2. In "Install from", select *Package Archive file* and browse the package in the directory where you currently have the file.
 
 
   
