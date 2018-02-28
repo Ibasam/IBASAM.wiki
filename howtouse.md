@@ -1,5 +1,26 @@
-# INPUT
+IBASAM simulation can be run using default parameters (corresponding to [Scorff river](https://www6.inra.fr/diapfc/Dispositifs/Observatoires-in-natura/Scorff)) with the commands below :
 
+1. Load Ibasam library in R:
+``` R
+library(Ibasam)
+```
+
+2. Run a simulation using the [demoIbasam](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/demoIbasam.R) function:
+``` R
+demoIbasam(10)
+```
+with 10 being the number of years to simulate.
+
+**Arguments**
+
+demoIbasam(nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, success = TRUE, empty = TRUE)
+
+* nYears: number of years to simulate. 
+* CC_Temp: increase of average water temperature (in degrees Celsius) over the simulation (ex: CC_Temp = 3). 
+* CC_Amp: increase of amplitude of water flow over the simulation (ex: CC_Amp = 1.25, i.e. +25%). 
+
+
+# INPUT
 
 ## Temporal series of environmental conditions
 
