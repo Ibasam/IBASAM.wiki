@@ -71,18 +71,21 @@ At the beginning of each simulation (a 1st of April) a virtual population was cr
 
 # OUTPUT
 
-1. Load Ibasam library in R:
-> library(Ibasam)
+Results can be stocked in a data frame:
+``` R
+res <- demoIbasam(10)
+```
 
-2. Run a simulation using the [demoIbasam](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/demoIbasam.R) function:
-> demoIbasam(10)
+This file contains a list of variables corresponding to individuals characteristics over their life time.
 
-with 10 being the number of years to simulate.
-
-**Arguments**
-
-demoIbasam(nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, success = TRUE, empty = TRUE)
-
-* nYears: number of years to simulate. 
-* CC_Temp: increase of average water temperature (in degrees Celsius) over the simulation (ex: CC_Temp = 3). 
-* CC_Amp: increase of amplitude of water flow over the simulation (ex: CC_Amp = 1.25, i.e. +25%). 
+| Parameters  | Description  | Values  |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
