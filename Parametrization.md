@@ -11,6 +11,8 @@ In R:
 > source(demoIbasam.R)
 
 
+The final parameterization of IBASAM are provided in table below:
+
 TO DO:
 * link to parameters and def
 * table with parameters values and description
