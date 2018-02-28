@@ -67,15 +67,5 @@ Below are the steps that should help you install the Ibasam package on your mach
    
   f) if you have an error message about dynamic_bitset of boost, it is because the compiler did not find boost, check the step II-a again and and redo the following steps. If you have an error of installation of the package after compilation of the Ibasam.so, check that R is finding the library path correctly and has installed Ibasam in the default folder, maybe then the problem is your administrative rights.
   
-----
-# Install R package
-
- Open a terminal, navigate to the directory where you currently have the file, and then execute:
-> R CMD INSTALL Ibasam_2.3.2.tar.gz
-
-Alternatively, from [Rstudio](https://www.rstudio.com):
-1. Tools > Install packages.  
-2. In "Install from", select *Package Archive file* and browse the package in the directory where you currently have the file.
-
 
   
