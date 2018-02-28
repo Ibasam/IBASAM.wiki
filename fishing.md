@@ -92,3 +92,7 @@ vectorSalmon Collection::fishing(double *fishParam)
 	return fishedColl;
 }
 ```
+
+
+
+https://github.com/Ibasam/IBASAM/blob/0a80e276155c90c66fe19db7ad2c315796ad6f08/IBASAM/R/fishing.R
