@@ -1,5 +1,3 @@
-# INPUT
-
 ## Temporal series of environmental conditions
 
 During simulations, three temporal series of environmental features influenced the life of the individuals: the river temperature, the river flow and the marine growth conditions (a variable synthesizing marine environment effects on growth, see [section](oceanclimate)). 
