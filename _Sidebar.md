@@ -15,4 +15,4 @@
   + [Input](Input)
   + [Parametrization](Parametrization)
   + [Output](Output)
-  + [Sensitivity](Sensitivity)
+  + [Model checking  and Sensitivity](checking)
