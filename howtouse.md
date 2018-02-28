@@ -16,8 +16,8 @@ with 10 being the number of years to simulate.
 demoIbasam(nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, success = TRUE, empty = TRUE)
 
 * nYears: number of years to simulate. 
-* CC_Temp: increase of average water temperature (in degrees Celsius) over the simulation (ex: CC_Temp = 3). 
-* CC_Amp: increase of amplitude of water flow over the simulation (ex: CC_Amp = 1.25, i.e. +25%). 
+* CC_Temp: increase of average water temperature (in degrees Celsius) over the simulation (ex: CC_Temp = 3). See [section](riverclimate) for more information.
+* CC_Amp: increase of amplitude of water flow over the simulation (ex: CC_Amp = 1.25, i.e. +25%). See [section](riverclimate) for more information.
 
 
 # INPUT
