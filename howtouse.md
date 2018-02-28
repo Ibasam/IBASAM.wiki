@@ -76,7 +76,7 @@ Results can be stocked in a data frame:
 res <- demoIbasam(10)
 ```
 
-This file contains a list of variables corresponding to individuals characteristics over their life time.
+The *res* object contains a list of variables corresponding to individuals characteristics over their life time.
 
 | Parameters  | Description  | Values  |
 |---|---|---|
