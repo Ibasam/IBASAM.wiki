@@ -18,3 +18,7 @@ The *res* object contains a list of variables corresponding to individuals chara
 |   |   |   |
 |   |   |   |
 |   |   |   |
+
+
+TO DO
+* link to R script to analyse data
