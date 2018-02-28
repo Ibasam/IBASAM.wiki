@@ -14,3 +14,5 @@ $$ Nmales ~ Poisson(MeanNMales) $$
 
 
 # Redd creation
+
+New individuals were born at the beginning of each summer step. For each redd, a date of emergence of the alevins from the gravel of their redd (DateEmergencei) was computed depending on the cumu- lated daily water temperatures during winter. A degree day (DD)
