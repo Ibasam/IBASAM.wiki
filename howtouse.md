@@ -1,9 +1,11 @@
 # INPUT
 
+
+## Temporal series of environmental conditions
+
 During simulations, three temporal series of environmental features influenced the life of the individuals: the river temperature, the river flow and the marine growth conditions (a variable synthesizing marine environment effects on growth, see [section](oceanclimate)). 
 
-These series can be observed data for the parameterization of the model (see [section](riverclimate)). To do so, 
-use the R functions called from the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) file:
+1. These series can be observed data for the parameterization of the model (see [section](riverclimate)). To do so, use the R functions called from the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) file:
 ``` R
 demoIbasam <-
 function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, 
@@ -18,15 +20,14 @@ function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = 
 ...
 ```
 
+> source(demoIbasam.R)
+
+
 with *mm* being a data frame containing daily water temperatures (in Celsius) and water flow (log of m^3/s) over the period to be simulated (years*365).
 
-Additional simulations utilize a set of the 3 series generated from stochastic climate models (see [river climate](riverclimate) and [ocean climate](oceanclimate) sections).
+2. Alternatively, simulations utilize a set of the 3 series generated from stochastic climate models (see [river climate](riverclimate) and [ocean climate](oceanclimate) sections).
 
-1. Initialization
-
-At the beginning of each simulation (a 1st of April) a virtual population was created with individuals from each life stages to represent a standard population from the Scorff river (Caudal and Prévost, 2008): 1.2 emerging juvenile/m2 of riffle and rapid equivalent area (RA), 1.32 parr of 1 year/100 m2 RA, 3.61 smolt running to sea/100 m2 RA, 3.61 grilse/1000 m2 RA (1 sea-winter anadromous adult) and 0.6 multiple sea winter individuals/1000 m2 RA. Each individual’s state variable was initialized by drawing from prob- ability distributions describing their variability (see Appendix A). The first simulation step was then a summer.
-
-2. Model parameterization
+## Model parameterization
 
 By default, Ibasam use the [default parameters](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/src/defaultParameters.h).
 Ibasam load the default parameters using the function [defaultParameters()](
@@ -35,6 +36,11 @@ https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/defaultParameters.R). One 
 In R:
 
 > source(demoIbasam.R)
+
+## Initialization
+
+At the beginning of each simulation (a 1st of April) a virtual population was created with individuals from each life stages to represent a standard population from the Scorff river (Caudal and Prévost, 2008): 1.2 emerging juvenile/m2 of riffle and rapid equivalent area (RA), 1.32 parr of 1 year/100 m2 RA, 3.61 smolt running to sea/100 m2 RA, 3.61 grilse/1000 m2 RA (1 sea-winter anadromous adult) and 0.6 multiple sea winter individuals/1000 m2 RA. Each individual’s state variable was initialized by drawing from probability distributions describing their variability (see Appendix A). The first simulation step was then a summer.
+
 
 
 # OUTPUT
