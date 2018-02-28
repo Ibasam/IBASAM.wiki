@@ -5,3 +5,8 @@ https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/defaultParameters.R). One 
 In R:
 
 > source(demoIbasam.R)
+
+
+TO DO:
+* link to parameters and def
+* table with parameters values and description
