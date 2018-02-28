@@ -70,7 +70,6 @@ function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = 
     setup_environment_parameters(def$envParam)
 ...
 ```
-See [code](https://github.com/Ibasam/IBASAM/blob/0a80e276155c90c66fe19db7ad2c315796ad6f08/IBASAM/R/demoIbasam.R#L22-L24)
 
 * Load the modified demoIbasam function:
 ``` R
