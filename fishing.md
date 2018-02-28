@@ -94,5 +94,6 @@ vectorSalmon Collection::fishing(double *fishParam)
 ```
 
 
+The R function can be find [here](https://github.com/Ibasam/IBASAM/blob/0a80e276155c90c66fe19db7ad2c315796ad6f08/IBASAM/R/fishing.R)
 
-https://github.com/Ibasam/IBASAM/blob/0a80e276155c90c66fe19db7ad2c315796ad6f08/IBASAM/R/fishing.R
+Parameters (exploitation rate) have to be defined [here](https://github.com/Ibasam/IBASAM/blob/56756672fe28cda7a580ebb81ddac88b8faa6679/IBASAM/R/demoIbasam.R#L35-L39)
