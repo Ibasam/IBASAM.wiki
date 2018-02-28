@@ -1,5 +1,8 @@
 # RUN IBASAM
 
+
+[!code[Main](https://github.com/Ibasam/IBASAM/blob/0a80e276155c90c66fe19db7ad2c315796ad6f08/IBASAM/R/demoIbasam.R#L1-L11)]
+
 IBASAM simulation can be run using default parameters (corresponding to [Scorff river](https://www6.inra.fr/diapfc/Dispositifs/Observatoires-in-natura/Scorff)) with the commands below :
 
 1. Load Ibasam library in R:
