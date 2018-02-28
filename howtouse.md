@@ -46,9 +46,7 @@ myIbasam(10)
 
 During simulations, three temporal series of environmental features influenced the life of the individuals: the river temperature, the river flow and the marine growth conditions (a variable synthesizing marine environment effects on growth, see [section](oceanclimate)). 
 
-1. These series can be observed data for the parameterization of the model (see [section](riverclimate)). To do so, use the R functions called from the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) file:
-
-
+1. These series can be observed data. To do so, use the R functions called from the [demoIbasam](IBASAM/IBASAM/R/demoIbasam.R) file:
 
 * Load your data:
 ``` R
@@ -76,7 +74,13 @@ function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = 
 source(demoIbasam.R)
 ```
 
-2. Alternatively, simulations utilize a set of the 3 series generated from stochastic climate models (see [river climate](riverclimate) and [ocean climate](oceanclimate) sections).
+2. Use observed data for the parameterization of the model (see [section](riverclimate)).
+
+TO DO 
+* link to files
+* script to analyse data and get parameters estimates
+
+Then, simulations utilize a set of the 3 series generated from stochastic climate models (see [river climate](riverclimate) and [ocean climate](oceanclimate) sections).
 
 ## Model parameterization
 
