@@ -1,4 +1,4 @@
-# Reproduction and red creation
+# Reproduction
 
 See [Code](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/src/Collection.cpp), lines 751-1004.
 
@@ -9,3 +9,6 @@ During the reproduction process, anadromous males (AM) and mature parr (MP) were
 $$ Nmales ~ Poisson(MeanNMales) $$
 
  AF were sorted along their weight (W) and were attributed in order Nmalesi specific AM depending on the availability and the weight of these AM and the potential number of AM just drawn. If for an AF i the number of available AM was lower than the potential number of AM then all the available AM were attributed to i. Otherwise, AMs were successively and randomly picked among the available AM with for each of these AM j a probability to be selected following: 
+
+
+# Redd creation
