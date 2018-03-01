@@ -4,6 +4,8 @@ Welcome to the IBASAM wiki!
        
 ![ibasam](IBASAM/image/ibasam.png)
 
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+
 # What is IBASAM?
 
 IBASAM (Individual Based Atlantic SAlmon Model) is a simulation model, developed with an individual-based demo-genetic structure and integrating a significant amount of knowledge on [*Salmo salar*](http://www.fishbase.se/summary/Salmo-salar.html). 
