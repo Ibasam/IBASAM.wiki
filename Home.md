@@ -2,7 +2,7 @@ Welcome to the IBASAM wiki!
 
 <img width="630" alt="ibasam" src="https://user-images.githubusercontent.com/14179200/33024686-0efb54d8-ce0c-11e7-957f-a956b12cbcf7.png">
        
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![ibasam](IBASAM/image/ibasam.png)
 
 # What is IBASAM?
 
