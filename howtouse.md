@@ -25,7 +25,7 @@ demoIbasam(nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning =
 
 Note that, the [demoIbasam](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/demoIbasam.R) function can be modified to adjust parameters values to your system.
 1. Create a copy of [demoIbasam](https://github.com/Ibasam/IBASAM/blob/master/IBASAM/R/demoIbasam.R). For example, *myIbasam.R*
-3. Rename the function and modify parameters values (see section below):
+3. Rename the function and modify parameters values (see [parametrization](Parametrization)section):
 ``` R
 myIbasam <-
 function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = FALSE, 
@@ -39,4 +39,3 @@ function (nYears, CC_Temp, CC_Amp, plotting = TRUE, window = FALSE, returning = 
 source(myIbasam.R)
 myIbasam(10)
 ```
-
