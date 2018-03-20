@@ -1,6 +1,6 @@
 * [Home](home)
 * [Model description](ibasam)
-  + [Reproduction](Reproduction)
+  + [SM1 - Reproduction](Reproduction)
   + [Genetic](Genetic)
   + [Growth](Growth)
   + [Survival](Survival)
