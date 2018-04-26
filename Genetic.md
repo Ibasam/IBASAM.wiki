@@ -13,6 +13,8 @@ A genetic value (gValTrait) could be computed as:
 
 $$ gValTrait =  \frac{ \sum_{r=1}^{nloci} {branch1(r) + branch2(r)} }{2 \times nloci}  \times RTrait + MTrait -  \frac{RTrait}{2} $$
 
+![](SM3-eq1.png)
+
 
 where *branchn(r)* was returning the locus r value (0 or 1) of the branch n, *MTrait* was the initialization mean value (at population level) and *RTrait* was the range of genetic values the trait could take. 
 
