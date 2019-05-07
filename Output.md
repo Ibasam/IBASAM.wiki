@@ -7,54 +7,52 @@ res <- demoIbasam(10)
 
 The *res* object contains a list of variables corresponding to individuals characteristics over their life time.
 
-
-| Parameters  | Description | Values | V3 |
-|-------------|----|----|----|
-| Lf          | Fork length (mm) | continuous | NA |
-| W           | Weight (gr) | NA | NA |
-| Fat         | NA | NA | NA |
-| AgeRiver    | NA | NA | NA |
-| AgeSea      | NA | NA | NA |
-| Female      | NA | NA | NA |
-| Parr        | NA | NA | NA |
-| Mature      | NA | NA | NA |
-| Atsea       | NA | NA | NA |
-| Smolt       | NA | NA | NA |
-| ID          | Individual id | NA | NA |
-| DW          | NA | NA | NA |
-| Returns     | Indicator of return to river | NA | NA |
-| Psurvival   | NA | NA | NA |
-| date        | NA | NA | NA |
-| year        | NA | NA | NA |
-| CollecID    | NA | NA | NA |
-| Wini        | Initial weight | NA | NA |
-| SpecificGR  | NA | NA | NA |
-| motherID    | Id of mother | NA | NA |
-| fatherID    | Id of father | NA | NA |
-| gG          | genetic value for growth | NA | NA |
-| gG_sea      | genetic value for growth at sea | NA | NA |
-| gPercF      | NA | NA | NA |
-| pG          | phenotypic value for growth | NA | NA |
-| pG_sea      | phenotypic value for growth at sea | NA | NA |
-| pPercF      | NA | NA | NA |
-| gSLmid      | NA | NA | NA |
-| galphaS     | NA | NA | NA |
-| pSLmid      | NA | NA | NA |
-| palphaS     | NA | NA | NA |
-| gFmid1      | genetic value for threshold (male parr) | NA | NA |
-| pFmid1      | phenotypic value for threshold (male parr) | NA | NA |
-| gFmid2      | genetic value for threshold (female parr) | NA | NA |
-| pFmid2      | phenotypic value for threshold (female parr) | NA | NA |
-| gFmid3      | genetic value for threshold (male anadromous) | NA | NA |
-| pFmid3      | phenotypic value for threshold (male anadromous) | NA | NA |
-| gFmid4      | genetic value for threshold (female anadromous) | NA | NA |
-| pFmid4      | phenotypic value for threshold (female anadromous) | NA | NA |
-| gNeutral    | neutral genes | NA | NA |
-| motherStrat | NA | NA | NA |
-| fatherStrat | NA | NA | NA |
-| NreproYear  | NA | NA | NA |
-| Nrepro      | NA | NA | NA |
-
+| Variable    | Description                                                                                    | Values                                   | Comments |
+|-------------|------------------------------------------------------------------------------------------------|------------------------------------------|----------|
+| Lf          | Fork length (mm)                                                                               | 94.1, 150.5, 96.5, 125.1, 143.9, 130.3   |          |
+| W           | Weight (gr)                                                                                    | 10.1, 32.7, 10.8, 19.1, 28.8, 21.4       |          |
+| Fat         | Fat content                                                                                    | 1.2, 1.7, 1.2, 1.3, 1.8, 1.3             |          |
+| AgeRiver    | Age in river                                                                                   | 1, 1, 1, 1, 1, 1                         |          |
+| AgeSea      | Age at sea                                                                                     | 0, 0, 0, 0, 0, 0                         |          |
+| Female      | Sexe (Female = 1, Male = 0)                                                                    | 0, 1, 1, 0, 1, 0                         |          |
+| Parr        | Juvenile                                                                                       | 1, 0, 1, 0, 0, 0                         |          |
+| Mature      | Maturation status /decision                                                                    | 0, 0, 0, 0, 0, 0                         |          |
+| Atsea       | If individual still at sea, equal 1                                                            | 0, 0, 0, 0, 0, 0                         |          |
+| Smolt       | Smolt status / run toward ocean                                                                | 0, 1, 0, 1, 1, 1                         |          |
+| ID          | Identification number. The last 2 numbers of the ID corresponds to the population ID (e.g. 01) | 67201, 74901, 80701, 81201, 92001, 96401 |          |
+| DW          | Weight loss                                                                                    | 0.4, 8.9, 0.5, 5.1, 7.2, 5.4             |          |
+| Returns     | Return to river / mature at sea                                                                | 0, 0, 0, 0, 0, 0                         |          |
+| Psurvival   | Survival probability                                                                           | 0.5, 0.5, 0.5, 0.6, 0.6, 0.6             |          |
+| date        | Number of days                                                                                 | 90, 90, 90, 90, 90, 90                   |          |
+| year        | Year number                                                                                    | 1, 1, 1, 1, 1, 1                         |          |
+| CollecID    | Population ID                                                                                  | 1, 1, 1, 1, 1, 1                         |          |
+| Wini        | Initial weight                                                                                 | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |          |
+| SpecificGR  | Individual growth rate                                                                         | 103.6, 108, 106.8, 111.3, 103.4, 108.7   |          |
+| motherID    | Individual ID from mother                                                                      | 0, 0, 0, 0, 0, 0                         |          |
+| fatherID    | Individual ID from father                                                                      | 0, 0, 0, 0, 0, 0                         |          |
+| gG          | Genetic value for growth in river                                                              | 0, 0, 0, 0.1, 0.1, 0                     |          |
+| gG_sea      | Genetic value for growth at sea                                                                | 0, -0.1, 0, 0, 0.1, 0                    |          |
+| gPercF      | Portion of W growth allocated to Fat reserves                                                  | 0.1, 0.1, 0.1, 0.1, 0.1, 0.1             |          |
+| pG          | Phenotypic value for growth (in river)                                                         | -0.1, 0.2, -0.1, 0, 0, -0.1              |          |
+| pG_sea      | Phenotypic value for growth at sea                                                             | 0.1, 0, 0.1, -0.1, 0.1, 0                |          |
+| pPercF      | Portion of W growth allocated to Fat reserves                                                  | 0.1, 0.1, 0.1, 0.1, 0.1, 0.1             |          |
+| gSLmid      | Genetic value for reaction norm for smoltification (slope)                                     | 89, 89, 89, 89, 89, 89                   |          |
+| galphaS     | Genetic value for reaction norm for smoltification (slope)                                     | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |          |
+| pSLmid      | Phenotypic value for reaction norm for smoltification (intercept)                              | 89, 89, 89, 89, 89, 89                   |          |
+| palphaS     | Phenotypic value for reaction norm for smoltification (intercept)                              | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |          |
+| gFmid1      | Genetic value for maturation threshold (precocious male parr)                                  | 1.4, 0.7, 1.6, 0.7, 1.4, 1               |          |
+| pFmid1      | Phenotypic value for maturation threshold (precocious male parr)                               | 1.2, 1.2, 1.1, 1, 1.3, 0.8               |          |
+| gFmid2      | Genetic value for maturation threshold (precocious female parr)                                | 40, 43, 36, 39, 48, 39                   |          |
+| pFmid2      | Phenotypic value for maturation threshold (precocious male parr)                               | 40.8, 47.8, 42.1, 43.1, 47.5, 39.9       |          |
+| gFmid3      | Genetic value for maturation threshold (anadromous male)                                       | 40, 72, 40, 32, 40, -24                  |          |
+| pFmid3      | Phenotypic value for maturation threshold (anadromous male)                                    | -7.6, 105.6, 93.3, 24, 23.4, -22.2       |          |
+| gFmid4      | Genetic value for maturation threshold (anadromous female)                                     | 70, 85, 130, 115, 145, 115               |          |
+| pFmid4      | Phenotypic value for maturation threshold (anadromous female)                                  | 65.2, 159.9, 155.8, 32.4, 190.7, 30.8    |          |
+| gNeutral    | Neutral gene                                                                                   | 0.5, 0.6, 0.6, 0.4, 0.4, 0.6             |          |
+| motherStrat | Life history strategy of mother (age in river . age at sea)                                    | 0, 0, 0, 0, 0, 0                         |          |
+| fatherStrat | Life history strategy of father (age in river . age at sea)                                    | 0, 0, 0, 0, 0, 0                         |          |
+| NreproYear  | Number of reproductive events                                                                  | 0, 0, 0, 0, 0, 0                         |          |
+| Nrepro      | Total number of reproductive events                                                            | 0, 0, 0, 0, 0, 0                         |          |
 
 TO DO
 * link to R script to analyse data
