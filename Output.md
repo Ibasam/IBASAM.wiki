@@ -36,10 +36,12 @@ The *res* object contains a list of variables corresponding to individuals chara
 | pG          | Phenotypic value for growth (in river)                                                         | -0.1, 0.2, -0.1, 0, 0, -0.1              |          |
 | pG_sea      | Phenotypic value for growth at sea                                                             | 0.1, 0, 0.1, -0.1, 0.1, 0                |          |
 | pPercF      | Portion of W growth allocated to Fat reserves                                                  | 0.1, 0.1, 0.1, 0.1, 0.1, 0.1             |          |
-| gSLmid      | Genetic value for reaction norm for smoltification (slope)                                     | 89, 89, 89, 89, 89, 89                   |          |
-| galphaS     | Genetic value for reaction norm for smoltification (slope)                                     | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |          |
-| pSLmid      | Phenotypic value for reaction norm for smoltification (intercept)                              | 89, 89, 89, 89, 89, 89                   |          |
-| palphaS     | Phenotypic value for reaction norm for smoltification (intercept)                              | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |          |
+| gSLmid      | Genetic value for reaction norm for smoltification (slope)                                     | 89, 89, 89, 89, 89, 89                   |   same as phenotypic value       |
+| galphaS     | Genetic value for reaction norm for smoltification (intercept)                                  | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |  same as phenotypic value        |
+| pSLmid      | Phenotypic value for reaction norm for smoltification (slope)                              | 89, 89, 89, 89, 89, 89                   |  assumed this norm was
+133 identical for older parrs and constant through time        |
+| palphaS     | Phenotypic value for reaction norm for smoltification (intercept)                              | 0.2, 0.2, 0.2, 0.2, 0.2, 0.2             |   assumed this norm was
+133 identical for older parrs and constant through time       |
 | gFmid1      | Genetic value for maturation threshold (precocious male parr)                                  | 1.4, 0.7, 1.6, 0.7, 1.4, 1               |          |
 | pFmid1      | Phenotypic value for maturation threshold (precocious male parr)                               | 1.2, 1.2, 1.1, 1, 1.3, 0.8               |          |
 | gFmid2      | Genetic value for maturation threshold (precocious female parr)                                | 40, 43, 36, 39, 48, 39                   |          |
